@@ -26,7 +26,7 @@ The category table lists ten topics ranked by replies, with one problem state pe
 | 9 | Installing and using XLibre on Manjaro | 9 | 408 |  | XLibre | Manjaro | Installation / updating / removal |
 
 **TAB1: Third-Party Software category sample results ranked by number of replies, with named entities and problem states derived from subject lines.**  
-
+```
 .  
 └── Third-Party Software Category Search Results/  
     ├── Installation/  
@@ -41,7 +41,8 @@ The category table lists ten topics ranked by replies, with one problem state pe
     │   ├── Windows 10 ISO  
     │   └── ThermalRight AIO  
     ├── Startup: Freecad  
-    └── Loading: AppImage  
+    └── Loading: AppImage 
+``` 
 **DIA1:** **Relationships between named entities and problem states, derived from the third-party  software category sample, organized according to the smaller of the two sets.**  
 
 ---
@@ -68,7 +69,7 @@ The entity table lists ten AppImage tagged topics ranked by replies, with one pr
 ## In the AppImage-tagged sample, Loading holds five out of nine entities, including AppImage and the library entities Shared Libraries and Libgio.
 
 The entity table codes Loading in four out of ten AppImage topics. Which named entities attach to Loading / Startup, and which of them are library entities? Loading holds the most entities, because the logic tree places five out of nine beneath that node. Those five are AppImage, Shared Libraries, OpenShot 3.0, VSCodium, and Libgio. Both library entities, Shared Libraries and Libgio, appear beneath the loading branch, suggesting an association. 
-
+```
 .  
 └── Third-Party Software Entity Search Results/  
     ├── Loading/  
@@ -82,5 +83,6 @@ The entity table codes Loading in four out of ten AppImage topics. Which named e
     │   └── UnityHub  
     ├── Crashing: AppImageLauncherd  
     └── Incorrect Behavior: Musescore  
+```
 **DIA2:** **Relationships between named entities and problem states, derived from the third-party software entity sample, organized according to the smaller of the two sets.**  
 	  
