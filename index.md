@@ -1,7 +1,8 @@
 # Installation leads the category sample, attaching to Python 3.11, OpenShot, KWin, DaVinci Resolve, and XLibre, and Loading / Startup leads the AppImage-tagged sample, attaching to AppImage, Shared Libraries, OpenShot 3.0, VSCodium, and Libgio.
 
 Installation and Loading / Startup lead both samples, because Installation draws 61 out of 146 replies in the category sample, and Loading / Startup draws 27 of 66 in the AppImage sample.   
-The Manjaro Linux Forum Sample Collector drew two samples from the Manjaro Linux Forum on September 21, 2026\. The category sample contains Third-Party Software topics, and the entity sample contains tagged AppImage topics. Which problem states attach to the most applications in the category sample and in the AppImage-tagged sample?
+The Manjaro Linux Forum Sample Collector drew two samples from the Manjaro Linux Forum on September 21, 2026\. The category sample contains Third-Party Software topics, and the entity sample contains tagged AppImage topics. Which problem states correlate with the most applications in either sample?
+
 
 Installation and Loading / Startup lead both samples, because each ranks first once and second once. Installation draws 61 of 146 replies in the category sample, ahead of Loading / Startup at 51\. Loading / Startup draws 27 out of 66 replies in the AppImage sample, ahead of Installation at 25\. The logic tree shows Loading holds five of nine entities, including the library entities Shared Libraries and Libgio, suggesting an association. 
 
@@ -10,7 +11,7 @@ Installation and Loading / Startup lead both samples, because each ranks first o
 ---
 ## In the category sample, Installation attached to Python 3.11, OpenShot, KWin, DaVinci Resolve, and XLibre, ahead of Connectivity, which attaches to Manjaro, Zoom, Windows 10 ISO, and ThermalRight AIO.
 
-The category table lists ten topics ranked by replies, with one problem state per row. Which applications attach to which problem states in the category sample? Installation draws 61 out of 146 replies, because five of ten topics carry that code. Python 3.11, Openshot, KWin, DaVinci Resolve, and XLibre code Installation problems. 
+The category table lists ten topics ranked by replies, with one problem state per row. Which applications correlate with Installation, Connectivity, and Loading / Startup? Installation draws 61 out of 146 replies, because five of ten topics carry that code. Python 3.11, Openshot, KWin, DaVinci Resolve, and XLibre code Installation problems. 
 
 | Sample number | Topic | Replies | Views | Tags | Named Entity 1 | Named Entity 2 | Problem |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
